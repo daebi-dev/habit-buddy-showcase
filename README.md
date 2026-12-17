@@ -30,11 +30,9 @@
 
 Day 23 of a new habit. One busy day, one missed check mark, and the streak drops back to zero. That was usually the moment I gave up.
 
-Most habit trackers punish you for being human. I wanted one that motivates instead: a joker for a bad day, a mini version of a habit for low-energy days, and a little celebration when things go well. I could not find it, so I built it for myself.
+Most habit trackers treat a missed day as failure. I wanted one that keeps me going instead: a joker for a bad day, a smaller version of the habit for low-energy days, and a little celebration when things go well. I could not find one that did all of this.
 
 ## What it does
-
-Habit Buddy helps people build habits without the guilt that most streak apps create. Missing one day should not erase three weeks of progress.
 
 - **Today view, calendar with colour levels, statistics** (week to year, swipeable) and a **year overview**
 - **Three goal types:** check off, amount (e.g. 8 glasses of water) and duration (e.g. 20 minutes of reading), with flexible schedules
@@ -105,10 +103,10 @@ flowchart LR
 
 ## Status
 
-Built for my own use and still growing. A public release is something I am considering.
+In daily use on my own iPhone and still growing.
 
 ## Contact
 
-Built by **Ebenezer** ([@daebi-dev](https://github.com/daebi-dev)). Questions, ideas or feedback? I would love to hear from you, reach out via my GitHub profile.
+Built by **Ebenezer**, software engineer in Hamburg. The case study on my website explains the app in more detail: [habit-buddy](https://ebenezer.daebi.workers.dev/projekte/habit-buddy). For questions or feedback, use the [contact form](https://ebenezer.daebi.workers.dev/#kontakt).
 
 <sub>© Ebenezer. All rights reserved. This repository contains no source code of the app.</sub>
